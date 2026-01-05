@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Muhammad Al Zaghloul 👋
 
-<!--
-**muhammad-alzaghloul/muhammad-alzaghloul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Informatics Engineering – Artificial Intelligence Specialization  
+🤖 AI | Computer Vision | Data Science | Flutter  
+🚀 Passionate about building real-world intelligent systems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Technical Skills
+- **Programming:** Python, Dart
+- **AI / ML:** Machine Learning, Deep Learning
+- **Computer Vision:** OpenCV, MediaPipe
+- **Frameworks:** PyTorch, TensorFlow
+- **Mobile Development:** Flutter
+- **Data Analysis:** Pandas, NumPy, Matplotlib
+- **Backend:** Django, REST APIs
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+---
+
+## 📌 Featured Projects (Coming Soon)
+- 🔍 Acne Detection & Skin Analysis (Computer Vision)
+- 🚗 Vehicle Damage Detection System
+- 📱 Flutter Applications (Mobile Apps)
+- 📊 Data Analysis Portfolio (EDA & ML)
+- 🎓 Graduation Project (AI-based System)
+
+---
+
+## 🎯 Interests
+- Computer Vision & Image Processing  
+- Applied AI for real-world problems  
+- AI-powered Mobile Applications  
+- Research & Continuous Learning  
+
+---
+
+## 🔗 Links
+- GitHub: https://github.com/muhammad-alzaghloul
